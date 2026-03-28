@@ -4,6 +4,9 @@ version = "0.1.0"
 edition = "2024"
 license = "MIT"
 repository = "https://github.com/rlee287/xor-hasher-rs.git"
+description = "Performant hashers for input data that is already highly randomized"
+keywords = ["hashers"]
+categories = ["algorithms", "no-std"]
 
 [features]
 std = []
